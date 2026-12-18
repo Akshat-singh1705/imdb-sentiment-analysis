@@ -1,0 +1,18 @@
+# Local Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+# Editors
+.vscode/
+.idea/
+# Saved models and large intermediate data
+*.pt
+*.pth
+*.pkl
+*.joblib
+# OS
+.DS_Store
+Thumbs.db

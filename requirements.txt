@@ -1,0 +1,9 @@
+# Core libraries used by the notebook; install compatible current versions.
+# Pin versions after a clean, successful reproduction.
+numpy
+pandas
+nltk
+scikit-learn
+torch
+jupyterlab
+ipykernel
